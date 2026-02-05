@@ -53,6 +53,8 @@ export default function MemoViewer({
       setSummaryError(null)
       setSaveSuccess(false)
     }
+    // memo 객체 전체가 아닌 id와 summary 변경 시에만 실행
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [memo?.id, memo?.summary])
 
   // 배경 클릭으로 모달 닫기
